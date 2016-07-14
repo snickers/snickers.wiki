@@ -1,8 +1,6 @@
 <p align="center">
   <img src="https://cloud.githubusercontent.com/assets/244265/16285772/292ffa0e-38a6-11e6-922e-a96f98699c63.png">
 </p>
-<br><br>
-
 # Snickers API How To
 
 
