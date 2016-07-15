@@ -13,8 +13,6 @@ Given a JSON file called `preset.json`:
   "name": "mp4_240p",
   "description": "Encodes video in H264/MP4 @ 240p",
   "container": "mp4",
-  "profile": "main",
-  "profileLevel": "3.1",
   "rateControl": "vbr",
   "video": {
       "height": "240",
@@ -23,6 +21,8 @@ Given a JSON file called `preset.json`:
       "bitrate": "1000000",
       "gopSize": "90",
       "gopMode": "fixed",
+      "profile": "main",
+      "profileLevel": "3.1",
       "interlaceMode": "progressive"
   },
   "audio": {
@@ -36,9 +36,30 @@ You can create a preset by sending the follow request:
 
 ```
 $ curl -X POST -d @preset.json http://api.host.com/presets
-< HTTP/1.1 200 OK
 ```
-
+```json
+{
+  "name": "mp4_240p",
+  "description": "Encodes video in H264/MP4 @ 240p",
+  "container": "mp4",
+  "rateControl": "vbr",
+  "video": {
+      "height": "240",
+      "width": "426",
+      "codec": "h264",
+      "bitrate": "1000000",
+      "gopSize": "90",
+      "gopMode": "fixed",
+      "profile": "main",
+      "profileLevel": "3.1",
+      "interlaceMode": "progressive"
+  },
+  "audio": {
+      "codec": "aac",
+      "bitrate": "64000"
+  }
+}
+```
 ### Listing Presets
 
 ```
@@ -54,8 +75,6 @@ $ curl -X GET http://api.host.com/presets
     "container": "mp4",
     "description": "HLS 1080 for tests",
     "name": "mp4_240p",
-    "profile": "main",
-    "profileLevel": "3.1",
     "rateControl": "vbr",
     "video": {
       "bitrate": "1000000",
@@ -63,6 +82,8 @@ $ curl -X GET http://api.host.com/presets
       "gopMode": "fixed",
       "gopSize": "90",
       "height": "240",
+      "profile": "main",
+      "profileLevel": "3.1",
       "interlaceMode": "progressive",
       "width": "426"
     }
@@ -75,10 +96,10 @@ $ curl -X GET http://api.host.com/presets
     "container": "webm",
     "description": "WebM @ 720p",
     "name": "webm_720p",
-    "profile": "main",
-    "profileLevel": "3.1",
     "rateControl": "vbr",
     "video": {
+      "profile": "main",
+      "profileLevel": "3.1",
       "bitrate": "1000000",
       "codec": "vp8",
       "gopMode": "fixed",
@@ -143,10 +164,10 @@ $ curl -X GET http://api.host.com/jobs
       "container": "webm",
       "description": "WebM @ 720p",
       "name": "webm_720p",
-      "profile": "main",
-      "profileLevel": "3.1",
       "rateControl": "vbr",
       "video": {
+        "profile": "main",
+        "profileLevel": "3.1",
         "bitrate": "1000000",
         "codec": "vp8",
         "gopMode": "fixed",
@@ -183,10 +204,10 @@ $ curl -X GET http://api.host.com/jobs/QWizjJwLP98LgTuQ
     "container": "webm",
     "description": "WebM @ 720p",
     "name": "webm_720p",
-    "profile": "main",
-    "profileLevel": "3.1",
     "rateControl": "vbr",
     "video": {
+      "profile": "main",
+      "profileLevel": "3.1",
       "bitrate": "1000000",
       "codec": "vp8",
       "gopMode": "fixed",
