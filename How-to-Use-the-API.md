@@ -231,4 +231,4 @@ With the `job ID`:
 $ curl -X GET http://api.host.com/jobs/QWizjJwLP98LgTuQ/start
 ```
 
-Then you should request job details in order to see the `status` and `progress` of each step.
+Then you should request [job details](https://github.com/snickers/snickers/wiki/How-to-Use-the-API#getting-job-details) in order to follow the `status` and `progress` of each step (downloading, encoding, uploading).
