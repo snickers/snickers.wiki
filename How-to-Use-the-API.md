@@ -154,7 +154,7 @@ $ curl -X GET http://api.host.com/jobs
 ```json
 [
   {
-    "destination": "ftp://login:pass@flv.io/output/",
+    "destination": "http://AWSKEY:AWSSECRET@BUCKET.s3.amazonaws.com/OBJECT",
     "id": "QWizjJwLP98LgTuQ",
     "preset": {
       "audio": {
@@ -194,7 +194,7 @@ $ curl -X GET http://api.host.com/jobs/QWizjJwLP98LgTuQ
 
 ```json
 {
-  "destination": "ftp://login:pass@flv.io/output/",
+  "destination": "http://AWSKEY:AWSSECRET@BUCKET.s3.amazonaws.com/OBJECT",
   "id": "QWizjJwLP98LgTuQ",
   "preset": {
     "audio": {
