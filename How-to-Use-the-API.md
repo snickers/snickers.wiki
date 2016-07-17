@@ -121,7 +121,7 @@ $ curl -X PUT -d @preset.json http://api.host.com/presets
 
 ### Creating a Job
 
-In order to create a job you need to specify a HTTP or S3 address of a source and a S3 address for the destination. Snickers now only supports one preset per job but the support for multiple presets is being addressed on [issue #40](https://github.com/snickers/snickers/issues/40).
+In order to create a job you need to specify a HTTP or S3 address of a source and a S3 address for the destination. Snickers only supports one preset per job but this problem is being addressed on [issue #40](https://github.com/snickers/snickers/issues/40).
 
 The format of the S3 address should be:
 ```
